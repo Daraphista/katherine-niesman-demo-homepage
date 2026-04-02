@@ -1,0 +1,477 @@
+{
+  "client": "Katherine Niesman",
+  "sections": [
+    {
+      "id": "navigation-bar",
+      "name": "Navigation Bar",
+      "status": "include",
+      "order": 1,
+      "content": {
+        "logoText": "Katherine Niesman",
+        "navLinks": [
+          "Listings",
+          "About",
+          "Communities",
+          "Services",
+          "Press",
+          "Testimonials",
+          "Contact"
+        ],
+        "burgerMenuLinks": [
+          "Listings",
+          "About Katherine",
+          "Communities",
+          "Services",
+          "Relocation",
+          "Press & Recognition",
+          "Testimonials",
+          "Contact"
+        ]
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Hero",
+      "status": "include",
+      "order": 2,
+      "content": {
+        "headline": "North Texas's Most Trusted Name in Real Estate",
+        "subheadline": "#1 Individual Agent in McKinney. $600M+ in Career Closed Sales. Your Collin County Expert Since 2003.",
+        "cta": "View Active Listings"
+      }
+    },
+    {
+      "id": "listings",
+      "name": "Listings",
+      "status": "include",
+      "order": 3,
+      "content": {
+        "sectionHeading": "Current Listings",
+        "sectionSubheading": "From McKinney estates to Collin County communities — properties represented with precision.",
+        "categoryLabels": [
+          "Active Listings",
+          "Recently Sold",
+          "Priority Access"
+        ],
+        "cta": "View All Listings"
+      }
+    },
+    {
+      "id": "about-founder-spotlight",
+      "name": "About / Founder Spotlight",
+      "status": "include",
+      "order": 4,
+      "content": {
+        "introLine": "#1 Individual Agent, Ebby Halliday McKinney — 2024",
+        "heading": "Katherine Niesman",
+        "bodyText": "Katherine Niesman has been a full-time REALTOR since 2003 and a consistent top producer across Collin County and within Ebby Halliday Realtors companywide — ranked #3 out of more than 2,000 agents in 2024. With over $600 million in career closed sales, she specializes in residential sales, luxury estates, new construction, and relocation across McKinney, Allen, Prosper, and the broader North Texas market. Before entering real estate, Katherine earned a degree in advertising and public relations and spent years in marketing management in Dallas — skills she applies directly to how she positions and presents every listing. Having personally relocated multiple times for her husband's career, she brings genuine empathy and operational fluency to every relocation client she serves. Clients consistently return for their second, third, and fifth transactions — because Katherine's standard of service doesn't end at closing.",
+        "ctaText": "Read Full Bio",
+        "accoladesBannerItems": [
+          "#1 McKinney Agent — Ebby Halliday 2024",
+          "#3 Companywide out of 2,000+ Agents — 2024",
+          "$600M+ Career Closed Sales",
+          "Top 1% of Realtors in the U.S.",
+          "Top 100 Realtors in Texas",
+          "No. 1 Individual Volume in McKinney — RealTrends Verified",
+          "America's Best Real Estate Agent — REAL Trends",
+          "Best of D Magazine",
+          "Five Star Professional — Texas Monthly",
+          "Outstanding Customer Service Award — Multiple Years",
+          "Top Individual Producer — Ebby McKinney Office Since 2007",
+          "Military on the Move Certified"
+        ]
+      }
+    },
+    {
+      "id": "stats-why-choose-us",
+      "name": "Stats / Why Choose Us",
+      "status": "include",
+      "order": 5,
+      "content": {
+        "sectionHeading": "The Record Speaks",
+        "subheading": "Two decades of results, relationship by relationship.",
+        "bodyText": "Katherine has been the top individual agent at the Ebby Halliday McKinney office since 2007 — a record built on precision pricing, aggressive negotiation, and a client-first approach that turns one transaction into a lifetime of trust. Whether navigating a competitive offer situation, managing a long-distance relocation, or selling an estate in a slow market, her outcomes are consistent because her process is.",
+        "stats": [
+          { "value": "$600M+", "label": "Career Closed Sales" },
+          { "value": "22+", "label": "Years as a Full-Time REALTOR" },
+          { "value": "293+", "label": "Transactions Closed" },
+          { "value": "Top 1%", "label": "Realtors in the U.S." },
+          { "value": "#1", "label": "Individual Agent, McKinney Office (2024)" },
+          { "value": "#3", "label": "Companywide out of 2,000+ Agents (2024)" }
+        ],
+        "cta": "View Active Listings"
+      }
+    },
+    {
+      "id": "press-media",
+      "name": "Press / Media",
+      "status": "include",
+      "order": 6,
+      "content": {
+        "sectionHeading": "As Seen In",
+        "mediaCards": [
+          {
+            "publication": "REAL Trends",
+            "description": "Named \"America's Best Real Estate Agent\" in Texas"
+          },
+          {
+            "publication": "D Magazine",
+            "description": "Best of D Magazine honoree since 2013"
+          },
+          {
+            "publication": "Texas Monthly",
+            "description": "Five Star Professional Real Estate Agent"
+          },
+          {
+            "publication": "RealTrends Verified",
+            "description": "No. 1 Individual Volume in McKinney"
+          },
+          {
+            "publication": "DFW Agent Magazine",
+            "description": "Featured in the 2024 \"Who's Who\" issue"
+          }
+        ]
+      }
+    },
+    {
+      "id": "communities-areas-served",
+      "name": "Communities / Areas Served",
+      "status": "include",
+      "order": 7,
+      "content": {
+        "sectionHeading": "Collin County and Beyond",
+        "subheading": "Deep local knowledge across North Texas's most sought-after communities.",
+        "areaCards": [
+          {
+            "areaName": "McKinney",
+            "description": "Katherine's home market and the hub of her practice. From established neighborhoods to new master-planned communities, she knows every enclave, school district, and builder track in the city."
+          },
+          {
+            "areaName": "Allen",
+            "description": "A competitive suburban market with strong appreciation and excellent schools. Katherine has represented buyers and sellers across Allen's most established residential corridors."
+          },
+          {
+            "areaName": "Prosper",
+            "description": "One of North Texas's fastest-growing communities. Katherine has guided clients into Prosper's premier neighborhoods and new construction developments."
+          },
+          {
+            "areaName": "Aubrey",
+            "description": "Emerging acreage and community living northwest of Frisco. Katherine serves buyers seeking more land and newer construction at accessible price points."
+          },
+          {
+            "areaName": "Frisco",
+            "description": "A high-demand market with significant new development activity and strong luxury inventory. Katherine's Ebby Halliday network gives her clients a competitive edge here."
+          },
+          {
+            "areaName": "Van Alstyne",
+            "description": "Rural property, acreage, and the region's quieter character. Katherine has represented buyers and sellers on complex rural and multi-lot transactions in this market."
+          },
+          {
+            "areaName": "Plano",
+            "description": "An established North Dallas suburb with deep resale inventory and strong corporate relocation demand. Katherine has served relocation clients throughout the Plano corridor."
+          },
+          {
+            "areaName": "Wylie & The Colony",
+            "description": "Established residential communities east and north of Dallas with strong family buyer demand. Active in both markets."
+          }
+        ]
+      }
+    },
+    {
+      "id": "navigation-cta-offers-services",
+      "name": "Navigation / CTA — Offers & Services",
+      "status": "include",
+      "order": 8,
+      "content": {
+        "sectionHeading": "How Katherine Works for You",
+        "shortDescriptor": "Representation that covers every angle — from first showing to final walkthrough and beyond.",
+        "linkItems": [
+          "Buyer Representation",
+          "Seller Representation",
+          "Relocation Services",
+          "New Construction Advisory",
+          "Luxury Listings",
+          "Investment Properties",
+          "Pricing & Valuation",
+          "Home Preparation & Staging"
+        ]
+      }
+    },
+    {
+      "id": "guides",
+      "name": "(Example Section) Guides",
+      "status": "example",
+      "order": 9,
+      "content": {
+        "sectionHeading": "(Example Section) Your North Texas Playbook",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "linkItems": [
+          "First-Time Buyer's Guide to Collin County",
+          "Seller's Roadmap: Pricing, Staging, and Closing",
+          "Relocating to McKinney: What to Know Before You Move",
+          "Neighborhood Guide: McKinney, Prosper & Allen",
+          "New Construction Buyer's Guide"
+        ]
+      }
+    },
+    {
+      "id": "featured-videos",
+      "name": "(Example Section) Featured Videos",
+      "status": "example",
+      "order": 10,
+      "content": {
+        "sectionHeading": "(Example Section) Inside the Listings",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "bodyText": "Step inside Collin County's most compelling properties — cinematic walkthroughs, neighborhood overviews, and market updates from Katherine directly.",
+        "cta": "Visit Our YouTube Channel"
+      }
+    },
+    {
+      "id": "app-spotlight",
+      "name": "(Example Section) App Spotlight",
+      "status": "example",
+      "order": 11,
+      "content": {
+        "sectionHeading": "(Example Section) Your Search, Simplified",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "bodyText": "Browse active listings, save your favorites, and get real-time alerts when new properties hit the Collin County market. The Collin Home Search app connects you to live MLS data with neighborhood context you won't find on the big portals — built for buyers who don't want to wait.",
+        "cta": "Download on the App Store"
+      }
+    },
+    {
+      "id": "magazine-spotlight",
+      "name": "(Example Section) Magazine Spotlight",
+      "status": "example",
+      "order": 12,
+      "content": {
+        "sectionHeading": "(Example Section) The Collin County Quarterly",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "bodyText": "A curated look at the North Texas market, the lifestyle, and the properties defining the region's next chapter. Each issue features market analysis, neighborhood spotlights, design trends, and an inside look at Katherine's most notable recent listings.",
+        "cta": "Read the Latest Issue"
+      }
+    },
+    {
+      "id": "custom-services",
+      "name": "Custom Services — Relocation Concierge",
+      "status": "include",
+      "order": 13,
+      "content": {
+        "sectionHeading": "Moving to Texas? You Need More Than a Map.",
+        "bodyText": "Katherine has personally relocated multiple times — and she has guided hundreds of families through the same process from states as far as California, Florida, Virginia, and beyond. From your first FaceTime tour to your final walkthrough, she manages every detail: coordinating showings around your travel schedule, acting as your on-the-ground proxy during inspections, navigating corporate relocation timelines, and connecting you with a vetted network of contractors, movers, and service providers when you arrive. Clients routinely close on homes they've never seen in person — because Katherine has already seen them for you.",
+        "cta": "Start Your Relocation"
+      }
+    },
+    {
+      "id": "testimonials",
+      "name": "Testimonials",
+      "status": "include",
+      "order": 14,
+      "content": {
+        "sectionHeading": "What Clients Say",
+        "testimonials": [
+          {
+            "name": "Vivian & Michael Y.",
+            "role": "Corporate relocation clients, Orlando to Dallas",
+            "quote": "Katherine stayed consistently connected — checking in weekly, keeping us informed and reassured every step of the way. In just two days of showings, we found our home. Her knowledge of Dallas, including new and up-and-coming areas, is truly impressive."
+          },
+          {
+            "name": "Liz S.",
+            "role": "Seller, McKinney",
+            "quote": "Katherine leveraged her extensive Ebby network to quickly identify an ideal buyer who brought us an excellent offer, and we closed the sale of our home much faster than we ever thought possible, especially in today's tricky market."
+          },
+          {
+            "name": "Donna C.",
+            "role": "Repeat client, 5 transactions over 20 years",
+            "quote": "She carefully watched over my best interest at all times. I find her extremely confident as well as malleable when necessary. She has proven herself again and again — always available, no matter what time of day or night."
+          },
+          {
+            "name": "Mike & Debbie B.",
+            "role": "Relocation clients, California to North Texas",
+            "quote": "Katherine didn't just find us a house — she helped us find our home and welcomed us to Texas with open arms. Her ability to navigate complex situations while maintaining her professional composure and warm demeanor truly sets her apart."
+          },
+          {
+            "name": "Cyrus T.",
+            "role": "Repeat client, 3 transactions in 6 years",
+            "quote": "Katherine's knowledge, experience, and work ethic are so far beyond what we have seen with other agents in other markets that we will never use anyone else in North Texas. We cannot thank nor praise her enough."
+          }
+        ],
+        "cta": "Read More Reviews"
+      }
+    },
+    {
+      "id": "blog",
+      "name": "(Example Section) Blog",
+      "status": "example",
+      "order": 15,
+      "content": {
+        "sectionHeading": "(Example Section) Market Insights",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "subheading": "North Texas trends, neighborhood deep-dives, and guidance from someone who knows the market from the inside.",
+        "cta": "Visit the Blog"
+      }
+    },
+    {
+      "id": "philanthropy",
+      "name": "(Example Section) Philanthropy",
+      "status": "example",
+      "order": 16,
+      "content": {
+        "sectionHeading": "(Example Section) Rooted in the Community",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "bodyText": "Real estate is about more than transactions — it's about the communities that form around them. Each year, a portion of every closed sale supports the Collin County Housing Access Fund, providing down-payment assistance to first-generation homebuyers in North Texas. Since the program's founding, it has helped more than 35 families purchase their first home.",
+        "cta": "Learn About Our Impact"
+      }
+    },
+    {
+      "id": "social-media",
+      "name": "(Example Section) Social Media",
+      "status": "example",
+      "order": 17,
+      "content": {
+        "sectionHeading": "(Example Section) Follow the Listings",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "platforms": [
+          { "platform": "Instagram", "followerCount": "18.4k followers" },
+          { "platform": "Facebook", "followerCount": "11.2k followers" },
+          { "platform": "YouTube", "followerCount": "4.8k subscribers" },
+          { "platform": "LinkedIn", "followerCount": "3.6k connections" }
+        ]
+      }
+    },
+    {
+      "id": "cta-form",
+      "name": "CTA Form",
+      "status": "include",
+      "order": 18,
+      "content": {
+        "sectionHeading": "Let's Talk",
+        "bodyText": "Whether you're buying, selling, or relocating — the conversation starts here. Katherine responds to every inquiry personally.",
+        "formFieldLabels": [
+          "Full Name",
+          "Phone Number",
+          "Email Address",
+          "How can Katherine help you?"
+        ]
+      }
+    },
+    {
+      "id": "office-locations",
+      "name": "(Example Section) Office Locations",
+      "status": "example",
+      "order": 19,
+      "content": {
+        "sectionHeading": "(Example Section) Our Offices",
+        "exampleNote": "This is an example of what this section could look like on your site.",
+        "locationCards": [
+          {
+            "city": "McKinney",
+            "address": "6051 W Virginia Parkway #100, McKinney, TX 75071",
+            "phone": "(972) 562-3969"
+          },
+          {
+            "city": "Frisco",
+            "address": "4200 Legacy Drive, Suite 100, Frisco, TX 75034",
+            "phone": "(972) 555-0183"
+          },
+          {
+            "city": "Plano",
+            "address": "8105 Raytheon Road, Suite 200, Plano, TX 75024",
+            "phone": "(972) 555-0147"
+          }
+        ]
+      }
+    },
+    {
+      "id": "newsletter-cta",
+      "name": "Newsletter CTA",
+      "status": "include",
+      "order": 20,
+      "content": {
+        "sectionHeading": "Stay Ahead of the Market",
+        "bodyText": "Market shifts, new listings, and neighborhood insights — delivered to your inbox before they hit the portals.",
+        "formFieldLabels": [
+          "First Name",
+          "Email Address"
+        ],
+        "checkboxLabels": [
+          "I'm interested in buying in North Texas",
+          "I'm considering selling my home",
+          "I'm relocating to the Dallas area"
+        ]
+      }
+    },
+    {
+      "id": "footer",
+      "name": "Footer",
+      "status": "include",
+      "order": 21,
+      "content": {
+        "logoText": "Katherine Niesman | Ebby Halliday Realtors",
+        "linkGroups": [
+          {
+            "groupName": "Listings",
+            "links": [
+              "Active Listings",
+              "Recently Sold",
+              "Request a Private Showing"
+            ]
+          },
+          {
+            "groupName": "Services",
+            "links": [
+              "Buyer Representation",
+              "Seller Representation",
+              "Relocation Services",
+              "New Construction",
+              "Investment Properties"
+            ]
+          },
+          {
+            "groupName": "About",
+            "links": [
+              "About Katherine",
+              "Press & Recognition",
+              "Testimonials"
+            ]
+          },
+          {
+            "groupName": "Communities",
+            "links": [
+              "McKinney",
+              "Allen",
+              "Prosper",
+              "Frisco",
+              "Aubrey",
+              "Plano"
+            ]
+          },
+          {
+            "groupName": "Contact",
+            "links": [
+              "Contact Katherine",
+              "Schedule a Consultation"
+            ]
+          }
+        ],
+        "contactInfo": {
+          "phone": "(469) 734-7977",
+          "officePhone": "(972) 562-3969",
+          "email": "katherineniesman@ebby.com",
+          "address": "6051 W Virginia Parkway #100, McKinney, TX 75071"
+        },
+        "socialMediaLinks": [
+          "Facebook",
+          "Instagram",
+          "LinkedIn"
+        ],
+        "disclaimerText": "Katherine Niesman is a licensed REALTOR in the state of Texas with Ebby Halliday Realtors. Texas Real Estate Commission Consumer Protection Notice. Texas Real Estate Commission Information About Brokerage Services. Equal Housing Opportunity. All information deemed reliable but not guaranteed.",
+        "associationLabels": [
+          "REALTOR®",
+          "MLS",
+          "Equal Housing Opportunity",
+          "Ebby Halliday Realtors"
+        ]
+      }
+    }
+  ]
+}
